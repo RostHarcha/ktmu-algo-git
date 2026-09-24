@@ -1,0 +1,8 @@
+diff --git a/README.md b/README.md
+index 23346b7..3ae3f98 100644
+--- a/README.md
++++ b/README.md
+@@ -1,2 +1,2 @@
+ # ktmu-algo-git
+-There is the most insteresting and useful info about this project
++Sorry, there is no any info
