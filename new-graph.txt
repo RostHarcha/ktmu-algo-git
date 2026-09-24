@@ -1,0 +1,80 @@
+* commit c7ec4fead7cd360d850d8c3bbcad0017fc41abaa
+| Author: rostislaww <rostharcha@gmail.com>
+| Date:   Thu Sep 24 13:38:59 2026 +0300
+| 
+|     feat: add git graph
+| 
+* commit 03f863e5c05b745343ec2d86040a379b9fada02c
+| Author: rostislaww <rostharcha@gmail.com>
+| Date:   Thu Sep 24 13:45:57 2026 +0300
+| 
+|     merge new2 to main via
+| 
+* commit c2cd36bfd958aca64adcaeea7a7fd5b5f89906d7
+| Author: rostislaww <rostharcha@gmail.com>
+| Date:   Thu Sep 24 13:41:47 2026 +0300
+| 
+|     Revert "fix: change extra-file.txt"
+|     
+|     This reverts commit 06e6c25a2e2785c975f209f99b4b4e16a72a09db.
+| 
+* commit 06e6c25a2e2785c975f209f99b4b4e16a72a09db
+| Author: rostislaww <rostharcha@gmail.com>
+| Date:   Thu Sep 24 13:41:31 2026 +0300
+| 
+|     fix: change extra-file.txt
+| 
+* commit 21b893b751bde033afb9484145a12ede7d2e97ef
+| Author: rostislaww <rostharcha@gmail.com>
+| Date:   Thu Sep 24 13:40:52 2026 +0300
+| 
+|     feat: add extra-file.txt
+| 
+* commit 063dd15c79b0ae900a6050bb12c049332f9e0d5b
+| Author: rostislaww <rostharcha@gmail.com>
+| Date:   Thu Sep 24 13:04:01 2026 +0300
+| 
+|     feat: add lorem ipsum file
+|   
+*   commit fc36a73f375915174589142c7cd0fcd66a8efaf4
+|\  Merge: 1b28736 9601587
+| | Author: rostislaww <rostharcha@gmail.com>
+| | Date:   Thu Sep 24 13:00:07 2026 +0300
+| | 
+| |     merge docs-change to main
+| | 
+| * commit 9601587d60e7b2f3a89acc46337811e07f78e221
+| | Author: rostislaww <rostharcha@gmail.com>
+| | Date:   Thu Sep 24 12:55:37 2026 +0300
+| | 
+| |     docs: change README.md
+| | 
+* | commit 1b28736c79527d61a57cc7da7c296ab8940bf923
+|/  Author: rostislaww <rostharcha@gmail.com>
+|   Date:   Thu Sep 24 12:57:04 2026 +0300
+|   
+|       docs: main branch changes
+| 
+* commit 945ba2711b9e73a3297b98fb87a137f88345e818
+| Author: rostislaww <rostharcha@gmail.com>
+| Date:   Thu Sep 24 12:52:05 2026 +0300
+| 
+|     feat: add log file
+| 
+* commit 5d9f558046a121ce7be02c1432f14bfa6d48e33b
+| Author: rostislaww <rostharcha@gmail.com>
+| Date:   Thu Sep 24 12:51:26 2026 +0300
+| 
+|     feat: add diff file, change README.md
+| 
+* commit bbf9c3485dab77dab116f200e325ad09041e1090
+| Author: rostislaww <rostharcha@gmail.com>
+| Date:   Thu Sep 24 12:49:19 2026 +0300
+| 
+|     docs: fill README.md
+| 
+* commit 530039bca425ce3651fb3b34e26eed19724b32e7
+  Author: Rostislaww <23660863+RostHarcha@users.noreply.github.com>
+  Date:   Thu Sep 24 12:43:43 2026 +0300
+  
+      Initial commit
