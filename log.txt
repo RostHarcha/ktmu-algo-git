@@ -1,0 +1,17 @@
+commit 5d9f558046a121ce7be02c1432f14bfa6d48e33b
+Author: rostislaww <rostharcha@gmail.com>
+Date:   Thu Sep 24 12:51:26 2026 +0300
+
+    feat: add diff file, change README.md
+
+commit bbf9c3485dab77dab116f200e325ad09041e1090
+Author: rostislaww <rostharcha@gmail.com>
+Date:   Thu Sep 24 12:49:19 2026 +0300
+
+    docs: fill README.md
+
+commit 530039bca425ce3651fb3b34e26eed19724b32e7
+Author: Rostislaww <23660863+RostHarcha@users.noreply.github.com>
+Date:   Thu Sep 24 12:43:43 2026 +0300
+
+    Initial commit
